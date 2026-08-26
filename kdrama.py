@@ -1,5 +1,6 @@
 import csv
 
+
 #uppgift 1
 
 def read_file(filename):
@@ -45,6 +46,7 @@ class Drama:
         else:
             return "Made in 2020. "
     
+
 #uppgift 3
 
 movie_info = read_file("kdrama.csv")
@@ -66,6 +68,7 @@ print(object_1.get_genre())  #get_genre test
 
 print(object_2.before_after_2020())  #before_after_2020 test
 
+
 #uppgift 4
 
 def sort_file(filename):
@@ -79,6 +82,7 @@ def sort_file(filename):
         return movie_objects
 
 movie_list = sort_file("kdrama.csv")
+
 
 #uppgift 5
 
