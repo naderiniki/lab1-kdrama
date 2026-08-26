@@ -8,6 +8,7 @@ def read_file(filename):
         next(csvfile)       #skips first row
         movie_file = []     
         for line in csvfile:
+            print(line)
             movie_file.append(line)
         return movie_file
 
